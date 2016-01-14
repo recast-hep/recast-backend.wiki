@@ -57,6 +57,11 @@
 
 ## Monitoring
 - Grafana
+- currently runs on http://testing-headnode.cern.ch:80
+
+### Repositories
+- https://github.com/kamon-io/docker-grafana-graphite (GitHub)
+- https://hub.docker.com/r/kamon/grafana_graphite/ (Docker Image)
 
 ## Control Center
 - core control center
