@@ -1,13 +1,13 @@
 ## RECAST Frontend
-- -> perimeter institute
-- new prototype recast-frontend.herokuapp.com
+- perimeter institute http://recast.perimeterinstitute.ca/
+- new prototype http://recast-frontend.herokuapp.com/
 
 ### repositories
 - https://github.com/recast-hep/recast-frontend (current site, Drupal based)
 - https://github.com/lukasheinrich/recast-newfrontend (possible start for new site, Flask + Celery + Postgres + Cern SSO)
 
 ## CAP
-- -> pseudo-cap.herokuapp.com
+- https://pseudo-cap.herokuapp.com/
 
 ### repositories
 - https://github.com/lukasheinrich/pseudo-cap (pseudo CAP implementation with REST-like API to get JSON data)
@@ -18,6 +18,8 @@
 - CERN internal registry
 
 ## Worker Node
+
+### Components
 - supervisord
 - diamond
 - statsd
