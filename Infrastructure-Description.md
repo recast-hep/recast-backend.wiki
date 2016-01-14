@@ -2,12 +2,20 @@
 - -> perimeter institute
 - new prototype recast-frontend.herokuapp.com
 
+## repositories
+- https://github.com/recast-hep/recast-frontend (current site, Drupal based)
+- https://github.com/lukasheinrich/recast-newfrontend (possible start for new site, Flask + Celery + Postgres + Cern SSO)
+
 # CAP
 - -> pseudo-cap.herokuapp.com
 
+## repositories
+- https://github.com/lukasheinrich/pseudo-cap (pseudo CAP implementation with REST-like API to get JSON data)
+- https://github.com/cernanalysispreservation (main CAP GitHub project)
+
 # Docker Registry
 - currently normal docker.io registry
-- CERN internal registry?
+- CERN internal registry
 
 # Worker Node
 - supervisord
@@ -16,8 +24,24 @@
 - celery worker
 - RECAST plugin
 
+# RECAST plugins (Celery Entry Point)
+
+- https://github.com/recast-hep/recast-cap-demo
+- https://github.com/recast-hep/recast-dilepton-demo
+- https://github.com/recast-hep/recast-docker-demo
+- https://github.com/recast-hep/recast-rivet-recaster-demo
+- https://github.com/recast-hep/recast-dmhiggs-demo
+- https://github.com/recast-hep/recast-fullchain-demo
+- https://github.com/recast-hep/recast-helloworld-demo
+- https://github.com/recast-hep/recast-hype-demo
+- https://github.com/recast-hep/recast-susyhiggs-demo
+
 # Workflow Execution (Adage)
+
 - multiple backends (multiprocessing / Celery? / IPython parallel?)
+
+## Repositories
+- https://github.com/lukasheinrich/adage
 
 # Monitoring
 - Grafana
