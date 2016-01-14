@@ -24,7 +24,11 @@
 - diamond
 - statsd
 - celery worker
+- RECAST backend
 - RECAST plugin
+
+### Repositories
+- https://github.com/recast-hep/recast-backend
 
 ## RECAST plugins (Celery Entry Point)
 
