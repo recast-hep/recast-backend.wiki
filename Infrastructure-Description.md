@@ -69,6 +69,7 @@
 
 ### Repositories
 - https://github.com/recast-hep/recast-control-center-prototype
+- https://github.com/recast-hep/recast-resultblueprints
 
 ## Redis Broker / Job Store
 
