@@ -27,7 +27,6 @@
 - RECAST backend
 - RECAST plugin
 - Docker
-
 - extra resources
   - CVMFS
   - AFS
