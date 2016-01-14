@@ -26,6 +26,13 @@
 - celery worker
 - RECAST backend
 - RECAST plugin
+- Docker
+
+- extra resources
+  - CVMFS
+  - AFS
+  - recast_auth
+
 
 ### Repositories
 - https://github.com/recast-hep/recast-backend
