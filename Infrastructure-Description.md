@@ -56,6 +56,9 @@
 - core control center
 - result blueprints
 
+### Repositories
+- https://github.com/recast-hep/recast-control-center-prototype
+
 ## Redis Broker / Job Store
 
 
