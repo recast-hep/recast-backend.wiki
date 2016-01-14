@@ -35,6 +35,7 @@
 
 ### Repositories
 - https://github.com/recast-hep/recast-backend
+- https://github.com/recast-hep/recast-cloudutils (OpenStack provisioning scripts)
 
 ## RECAST plugins (Celery Entry Point)
 
@@ -72,6 +73,21 @@
 - https://github.com/recast-hep/recast-resultblueprints
 
 ## Redis Broker / Job Store
+- just vanilla redis store hosted on recast-demo.cern.ch
 
-
-
+## Misc
+- docker swarm/compose experiment
+  - docker-compose setup to run adage with celery backend
+- recast cli app
+  - cli to interact with frontend (add requests, list requests, etc)
+  - https://github.com/recast-hep/recast-cli
+- RECAST python API
+  - python wrapper for REST API of frontend
+  - https://github.com/recast-hep/recast-api
+- RECAST requests via pull-requests and GitHub Webhooks
+  - https://github.com/recast-hep/recast-github-webhooks
+- Selenium testing 
+  - https://github.com/recast-hep/recast-frontend-testing
+- Developer Kit
+  - help develop new recast plugins locally (i.e. celery entry points) 
+  - https://github.com/recast-hep/recast-devkit
