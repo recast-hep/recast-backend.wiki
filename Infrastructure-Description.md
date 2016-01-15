@@ -43,9 +43,14 @@ the celery task does three things:
 
 The plugin entry function has the signature 
     
-    def func(ctx):
+    def pluginfunc_name(ctx):
         pass
 
+examples:
+
+https://github.com/recast-hep/recast-cap-demo/blob/master/recastcap/backendtasks.py#L11
+https://github.com/recast-hep/recast-dilepton-demo/blob/master/recastdilepton/backendtasks.py#L8
+https://github.com/recast-hep/recast-rivet-recaster-demo/blob/master/recastrivet/backendtasks.py#L62
 
 ### Components
 - supervisord
