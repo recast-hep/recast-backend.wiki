@@ -1,6 +1,9 @@
 ## RECAST Frontend
+This component is the public-facing service, where people outside of the experiments can request new reprocessings. It also provides a REST API to both create and query these requests.
+
 - perimeter institute http://recast.perimeterinstitute.ca/
 - new prototype http://recast-frontend.herokuapp.com/
+
 
 ### repositories
 - https://github.com/recast-hep/recast-frontend (current site, Drupal based)
@@ -14,10 +17,35 @@
 - https://github.com/cernanalysispreservation (main CAP GitHub project)
 
 ## Docker Registry
+We're moving to a docker-based infrastructure to store actual analysis code + data resources. These Docker images should be provided by the analysis team for every major processing step.
+
 - currently normal docker.io registry
 - CERN internal registry
 
 ## Worker Node
+This is the component that actually receives the request and runs the analysis workflow to produce the new results needed to fulfill the request.
+
+The node runs a Celery worker process which all know about a single Celery Task (recsastbackend.backendtasks:run_analysis)
+https://github.com/recast-hep/recast-backend/blob/master/recastbackend/backendtasks.py#L191
+
+the celery task does three things:
+1. Setup 
+  - prepares workdirectory
+  - downloads request zipfile from RECAST frontend, unzips
+2. Body
+  - run the python function given by the RECAST plugin with the request context
+3. Finish (On Success)
+  - collect result files
+  - upload back to control center / calling host 
+4. Teardown (Always)
+  - copy log files to local quanrantine (for debugging)
+  - delete workdir
+
+The plugin entry function has the signature 
+    
+    def func(ctx):
+        pass
+
 
 ### Components
 - supervisord
