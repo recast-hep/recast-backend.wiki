@@ -57,6 +57,8 @@ i.e. the task receives the names of these functions in a format `module:funcname
 - onsuccess:
   - `recastbackend.backendtasks.generic_onsuccess` (used by `recast-localsub`) 
   - `recastbackend.backendtasks.onsuccess` (user by `recast-prodsub` and Control Center)
+- teadownfunc:
+  - `recastbackend.backendtasks.cleanup` used by both CLI apps
 
 The context prepared by the submission, includes a plugin entry function in the same format `module:name` which must have the signature:
     
