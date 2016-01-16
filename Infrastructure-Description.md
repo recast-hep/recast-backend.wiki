@@ -43,6 +43,12 @@ the celery task does three things:
   - copy log files to local quanrantine (for debugging)
   - delete workdir
 
+The signature for that celery task is
+
+    @shared_task
+    def run_analysis(setupfunc,onsuccess,teardownfunc,ctx):
+        ...
+
 The plugin entry function has the signature 
     
     def pluginfunc_name(ctx):
