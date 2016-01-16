@@ -30,6 +30,7 @@ The node runs a Celery worker process which all know about a single Celery Task 
 https://github.com/recast-hep/recast-backend/blob/master/recastbackend/backendtasks.py#L191
 
 the celery task does three things:
+
 1. Setup 
   - prepares workdirectory
   - downloads request zipfile from RECAST frontend, unzips
