@@ -56,7 +56,7 @@ i.e. the task receives the names of these functions in a format `module:funcname
   - `recastbackend.backendtasks.setupFromURL` (for input zip from generic URL, used by `recast-localsub` CLI app) 
 - onsuccess:
   - `recastbackend.backendtasks.generic_onsuccess` (used by `recast-localsub`) 
-  - `recastbackend.backendtasks.generic_success`  
+  - `recastbackend.backendtasks.onsuccess` (user by `recast-prodsub` and Control Center)
 
 The plugin entry function has the signature 
     
