@@ -58,16 +58,18 @@ i.e. the task receives the names of these functions in a format `module:funcname
   - `recastbackend.backendtasks.generic_onsuccess` (used by `recast-localsub`) 
   - `recastbackend.backendtasks.onsuccess` (user by `recast-prodsub` and Control Center)
 
-The plugin entry function has the signature 
+The context prepared by the submission, includes a plugin entry function in the same format `module:name` which must have the signature:
     
     def pluginfunc_name(ctx):
         pass
 
-examples:
+currently we have these examples:
 
 - https://github.com/recast-hep/recast-cap-demo/blob/master/recastcap/backendtasks.py#L11
 - https://github.com/recast-hep/recast-dilepton-demo/blob/master/recastdilepton/backendtasks.py#L8
 - https://github.com/recast-hep/recast-rivet-recaster-demo/blob/master/recastrivet/backendtasks.py#L62
+
+
 
 ### Components
 - supervisord
