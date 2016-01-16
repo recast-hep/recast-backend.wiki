@@ -49,6 +49,15 @@ The signature for that celery task is
     def run_analysis(setupfunc,onsuccess,teardownfunc,ctx):
         ...
 
+i.e. the task receives the names of these functions in a format `module:funcname`. In production these are used:
+
+- setupfunc: 
+  - `recastbackend.backendtasks.setup` (for input zip from RECAST frontend retrieved via recast-api, used by `recast-prodsub ` CLI app  and Control Center )
+  - `recastbackend.backendtasks.setupFromURL` (for input zip from generic URL, used by `recast-localsub` CLI app) 
+- onsuccess:
+  - `recastbackend.backendtasks.generic_onsuccess` (used by `recast-localsub`) 
+  - `recastbackend.backendtasks.generic_success`  
+
 The plugin entry function has the signature 
     
     def pluginfunc_name(ctx):
