@@ -74,18 +74,34 @@ currently we have these examples:
 
 
 ### Components
+This section will include a description of the various services / components expected to run on a worker node
+
 - supervisord
+  - this controls the recast worker process
+    - process name `recast_worker` 
+    - start script is in `/home/recast/start_worker.sh`
+  - configuration is `/etc/supervisord.conf`
 - diamond
+  - this runs periodic system inspection scripts (like Memory, Cpu etc)
+  - configuration is in `/etc/diamond/diamond.conf`
+  - data is archived in `/var/log/diamond` and sent to statsd server on monitor host (currently `testing-headnode`
 - statsd
+   - python module needed for diamond for sensind system info
 - celery worker
+  - see detailed description above
 - RECAST backend
+  - see detailed description above
 - RECAST plugin
+  - see detailed description above
 - Docker
+  - vanilla docker installation, this is called by adage to execute steps in the workflow
 - extra resources
   - CVMFS
+    - configuration in `/etc/cvmfs/default.local`
   - AFS
+    - comes preconfigured in CC7
   - recast_auth
-
+    - on provisioning we request a host autoenrolling GRID host certificate via `cern-get-certificate` and store this in `/home/recast/recast_auth` together with a script that can retrieve a MyProxy grid proxy. this can be optionally mounted on docker containers to give them access to GRID resources.
 
 ### Repositories
 - https://github.com/recast-hep/recast-backend
